@@ -45,7 +45,7 @@ UNSURE how wide -> GO WIDER. Independent agents are cheap; a weak decision someo
 ## MECHANISM
 DISPATCH: the Workflow tool if one is exposed, else parallel Task / general-purpose sub-agents. The harness is irrelevant — the fresh-context fan-out + the three stages is what matters.
 MODEL_BAND (a band, not an open ceiling):
-- FLOOR: never below the top reasoning tier available. A weak reviewer produces a weak review that still LOOKS real.
+- FLOOR: never below the top reasoning tier available — and always that tier's NEWEST version: name reviewers by tier/family (the alias that tracks the current release), never by an old version id. A weak or stale reviewer produces a weak review that still LOOKS real.
 - CEILING: the fan-out is N parallel passes — the one place cost multiplies. Pin reviewers explicitly; do NOT let them inherit a lighter model, and do NOT put all N on the priciest tier unless the user asked this run. Prefer ONE pass on the priciest tier over N.
 BLINDNESS: each agent blind to the others AND to your intent. No shared scratchpad, no seeing each other's output. Overlap that survives independent eyes = signal; groupthink you engineered = noise.
 PIPELINE: Round 1 (independent) -> Round 2 (cross-exam, BIG only) -> Synthesis (consumes BOTH rounds). Gut-check = Round 1 -> Synthesis.
